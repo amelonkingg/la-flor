@@ -39,7 +39,7 @@ async function loadProducts() {
     const { data, error } = await supabaseClient
         .from("products")
         .select("*")
-        .order("created_at", { ascending: true });
+        .order("created_at", { ascending: false });
 
     if (error) {
         console.log("პროდუქტების ჩატვირთვის შეცდომა:", error);
